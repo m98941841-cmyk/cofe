@@ -1,0 +1,33 @@
+package com.alphahookan.cafe.ui.theme
+
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+
+private val DarkColorScheme = darkColorScheme(
+    primary = HookanGold,
+    onPrimary = Color.Black,
+    primaryContainer = HookanCopper,
+    onPrimaryContainer = Color.White,
+    secondary = HookanAmber,
+    onSecondary = Color.Black,
+    background = DarkBackground,
+    onBackground = TextPrimary,
+    surface = DarkSurface,
+    onSurface = TextPrimary,
+    surfaceVariant = DarkSurfaceVariant,
+    onSurfaceVariant = TextSecondary,
+    outline = CardBorderGold
+)
+
+@Composable
+fun AlphaHookanTheme(
+    content: @Composable () -> Unit
+) {
+    MaterialTheme(
+        colorScheme = DarkColorScheme,
+        content = content
+    )
+}
